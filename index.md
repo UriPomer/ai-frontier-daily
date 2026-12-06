@@ -1,6 +1,7 @@
 # 日报索引
 
 <!-- DAILY_INDEX_START -->
+- [2026-12-06｜Ergo、MiniMax M4、Qwen4、Freehand、HarnessTax、RSI Bench 与 Agent 上下文管理](daily/2026-12-06.md)
 - [2026-11-29｜GLM-5.4、RCI、EfficientSkill、SIM、GUARD、跨模型缓存与生产验证](daily/2026-11-29.md)
 - [2026-11-22｜GPT-6.2、Gemini 4 Neon、Inkling 2 Mini、Qwen4-Max、FrontierHarness 与 Agent 记忆](daily/2026-11-22.md)
 - [2026-11-15｜Claude Fable 5.2、Gemini Hydrogen、RIME、AlphaProof Code 与 Singularity-Bench](daily/2026-11-15.md)
